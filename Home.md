@@ -1,7 +1,7 @@
 # Procesul de dezvoltare software
 
 ***
-* [User stories](https://github.com/AlexxCrp/MDS-Pet_Finder/wiki/User-stories) & [backlog creation]()
+* [User stories](https://github.com/AlexxCrp/MDS-Pet_Finder/wiki/User-stories) & [backlog creation](https://github.com/AlexxCrp/MDS-Pet_Finder/wiki/Backlog)
 * [UML]()
 * Source control: Commit-urile se pot vedea pe pagina principala a proiectului
 * [Bug Reporting]()
