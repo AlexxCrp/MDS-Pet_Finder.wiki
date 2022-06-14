@@ -1,1 +1,11 @@
-User Stories
+- User story: Because my kids are very peculiar, I would love a way to find pets with very specific characteristics so that my kids will love them when I get them for Christmas.
+- User story: As a man who is actively looking for a new pet, I would like to save time and not drive around to different shelters only to not find any pet that I like, so I would love to be able to view a large selection of pets with the click of a button
+- User story:  As a person who just adopted a pet from someone, I'd like to be able to leave a review of the owner on their profile and a rating so other people interested in adopting a pet from them could read them.
+- User story: As a tarantula enthusiast, I would love to be notified when a new tarantula is up for adoption, considering how rare this happens
+- User story: I'd love to be able to communicate with specifically german shepherd owners in my area, to find diverse tips and tricks about rising mine
+- User story: As a someone who is interested in adopting a pet I'd like to see how many people added a pet in their "favourites" category
+- User story: As someone who is interested in adopting a pet, I'd like to see how rare it is for a pet of that breed to be up for adoption on the app.
+- User story: As a pet owner who has more animals up for adoption, I'd like to be able to get a shareable link to my profile
+- User story: As someone who is interested in adopting a pet I'd like to be able to reserve the pet I'm interested in adopting for a maximum of 24 hours, and if I won't end up adopting that pet, other people interested in that pet will get a notification.
+- User Story: As a pet owner who has no car, I would love a way to put my pet up for adoption online and not have to drive it to a shelter in another town
+- User story: As someone who is interested in giving a pet for adoption I'd like to see some statistics about how easily can a bet get adopted
