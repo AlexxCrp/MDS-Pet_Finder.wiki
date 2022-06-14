@@ -1,4 +1,4 @@
-# Pagina principala
+# Procesul de dezvoltare software
 
 ***
 * [User stories]() & [backlog creation]()
