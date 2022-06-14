@@ -1,4 +1,9 @@
 # Pagina principala
 
 ***
-Aici se afla cerintele din barem
+* [User stories]() & [backlog creation]()
+* [UML]()
+* Source control: Commit-urile se pot vedea pe pagina principala a proiectului
+* [Bug Reporting]()
+* Folosirea unui build tool: Build tool-ul default integrat in cisual studio pentru proiecte asp.net
+* Code standards: Respectat [C# Coding Conventions](), cu mici schimbari (nume de clase/variabile in romana)
