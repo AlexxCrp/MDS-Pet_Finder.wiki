@@ -6,4 +6,4 @@
 * Source control: Commit-urile se pot vedea pe pagina principala a proiectului
 * [Bug Reporting]()
 * Folosirea unui build tool: Build tool-ul default integrat in cisual studio pentru proiecte asp.net
-* Code standards: Respectat [C# Coding Conventions](), cu mici schimbari (nume de clase/variabile in romana)
+* Code standards: Respectat [C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions), cu mici schimbari (nume de clase/variabile in romana)
